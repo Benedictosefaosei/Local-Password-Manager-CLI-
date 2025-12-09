@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "kdf": {
+    "name": "pbkdf2_hmac_sha256",
+    "salt_b64": "SIxUfaHQIlP6fqdcqNUK6w==",
+    "iterations": 300000
+  },
+  "cipher": {
+    "name": "chacha20_poly1305",
+    "nonce_b64": "OG4Kod3r+fiM1tXz",
+    "ciphertext_b64": "ToEo+jUvoLTxke9lzFpeawxr4yWF17Q3zf5PX3Wzmt9TtAuudRYSO/xRwNXq8KiOWFxkmWgQ7dd0saDHlxM0PnzHio9885/S7LevY61Ay5J1f3cfH5UsgpACFa/nTwZhr5fimpw7QfvgdCON"
+  }
+}

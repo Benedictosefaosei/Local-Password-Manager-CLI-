@@ -1,0 +1,139 @@
+Script started on Mon Dec  8 20:06:26 2025
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpip install "cryptography>=42.0.5"[27m[34D[27mp[27mi[27mp[27m [27mi[27mn[27ms[27mt[27ma[27ml[27ml[27m [27m"[27mc[27mr[27my[27mp[27mt[27mo[27mg[27mr[27ma[27mp[27mh[27my[27m>[27m=[27m4[27m2[27m.[27m0[27m.[27m5[27m"[?2004l
+Collecting cryptography>=42.0.5
+  Downloading cryptography-46.0.3-cp311-abi3-macosx_10_9_universal2.whl.metadata (5.7 kB)
+Collecting cffi>=2.0.0 (from cryptography>=42.0.5)
+  Downloading cffi-2.0.0-cp311-cp311-macosx_10_13_x86_64.whl.metadata (2.6 kB)
+Collecting pycparser (from cffi>=2.0.0->cryptography>=42.0.5)
+  Using cached pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+Downloading cryptography-46.0.3-cp311-abi3-macosx_10_9_universal2.whl (7.2 MB)
+[?25l   [38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/7.2 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;5;237m╺[0m[38;5;237m━━━━━━━━━━━━━[0m [32m4.7/7.2 MB[0m [31m40.3 MB/s[0m eta [36m0:00:01[0m[2K   [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m7.2/7.2 MB[0m [31m30.9 MB/s[0m  [33m0:00:00[0m
+[?25hDownloading cffi-2.0.0-cp311-cp311-macosx_10_13_x86_64.whl (184 kB)
+Using cached pycparser-2.23-py3-none-any.whl (118 kB)
+Installing collected packages: pycparser, cffi, cryptography
+[?25l[2K   [38;5;237m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0/3[0m [pycparser][2K   [38;2;249;38;114m━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[38;2;249;38;114m╸[0m[38;5;237m━━━━━━━━━━━━━[0m [32m2/3[0m [cryptography][2K   [38;2;114;156;31m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m3/3[0m [cryptography]
+[?25h[1A[2KSuccessfully installed cffi-2.0.0 cryptography-46.0.3 pycparser-2.23
+
+[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m A new release of pip is available: [0m[31;49m25.2[0m[39;49m -> [0m[32;49m25.3[0m
+[1m[[0m[34;49mnotice[0m[1;39;49m][0m[39;49m To update, run: [0m[32;49mpip install --upgrade pip[0m
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hppython password_manager.py[?2004l
+usage: password_manager.py [-h] [--vault VAULT] {init,list,get,add,remove,change-master} ...
+password_manager.py: error: the following arguments are required: cmd
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hcclear[?2004l
+[3J[H[2J[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json init[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27mi[27mn[27mi[27mt[1B[K[A[115C[?2004l[1B
+Create master password: 
+Re-enter master password: 
+[+] Created vault at myvault.json
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json add github --username yourname[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27ma[27md[27md[27m [27mg[27mi[27mt[27mh[27mu[27mb[27m [27m-[27m-[27mu[27ms[27me[27mr[27mn[27ma[27mm[27me[27m [27my[27mo[27mu[27mr[27mn[27ma[27mm[27me[1B[K[A[141C        [7mBenedictosefaosei[27m[17D[27mB[27me[27mn[27me[27md[27mi[27mc[27mt[27mo[27ms[27me[27mf[27ma[27mo[27ms[27me[27mi[1B[A[150C[?2004l[1B
+Master password: 
+Password to store: 
+Notes (optional): It start with No
+[+] Entry saved.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json list[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[1B[K[A[115C[?2004l[1B
+Master password: 
+github
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json get github[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27mg[27me[27mt[27m [27mg[27mi[27mt[27mh[27mu[27mb[1B[K[A[121C[?2004l[1B
+Master password: 
+Label: github
+Username: Benedictosefaosei
+Password: emma
+Notes: It start with No
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json list[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[1B[K[A[115C                                              p  [7mpython password_manager.py --vault myvault.json remove github[1B[27m
+[K[A[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27mr[27me[27mm[27mo[27mv[27me[27m [27mg[27mi[27mt[27mh[27mu[27mb[2B[K[A[A[124C[?2004l[2B
+Master password: 
+[+] Entry removed.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json list[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[1B[K[A[115C[?2004l[1B
+Master password: 
+(empty)
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json list[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[1B[K[A[115C[?2004l[1B
+Master password: 
+(empty)
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hpython password_manager.py --vault myvault.json list
+[K[K[?2004l
+Master password: 
+(empty)
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hpython password_manager.py --vault myvault.json list
+[K[K[A[115C[?2004l[1B
+Master password: 
+Error: Incorrect master password or vault has been tampered with.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hpython password_manager.py --vault myvault.json list
+[K[K[?2004l
+Master password: 
+Error: Incorrect master password or vault has been tampered with.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mcat myvault.json[27m
+[K[A[63C[27mc[27ma[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[1B[K[A[79C[?2004l[1B
+{
+  "version": 1,
+  "kdf": {
+    "name": "pbkdf2_hmac_sha256",
+    "salt_b64": "IR14t45SU6b3tiJjVq507w==",
+    "iterations": 300000
+  },
+  "cipher": {
+    "name": "chacha20_poly1305",
+    "nonce_b64": "UzXriSvGM894UErj",
+    "ciphertext_b64": "QsDjjgJgKyArXan7ROxvJrgi5xbLm4hLmZmYQQHxdA=="
+  }
+}[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json list[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[1B[K[A[115C[?2004l[1B
+Error: Incorrect padding
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json change-master[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27mc[27mh[27ma[27mn[27mg[27me[27m-[27mm[27ma[27ms[27mt[27me[27mr[1B[K[A[124C[?2004l[1B
+Error: Incorrect padding
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hpython password_manager.py --vault myvault.json change-master
+[K[K[?2004l
+Current master password: 
+New master password: 
+Re-enter new master password: 
+[+] Master password changed.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault myvault.json list[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27mm[27my[27mv[27ma[27mu[27ml[27mt[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[1B[K[A[115C[?2004l[1B
+Master password: 
+(empty)
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hcclear[?2004l
+[3J[H[2J[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json init[27m[49D[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27mi[27mn[27mi[27mt[?2004l
+Create master password: 
+Re-enter master password: 
+[+] Created vault at demo.json
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json add email --username gideon[27m[72D[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27ma[27md[27md[27m [27me[27mm[27ma[27mi[27ml[27m [27m-[27m-[27mu[27ms[27me[27mr[27mn[27ma[27mm[27me[27m [27mg[27mi[27md[27me[27mo[27mn      [7mBenedictosefaosei[27m[17D[27mB[27me[27mn[27me[27md[27mi[27mc[27mt[27mo[27ms[27me[27mf[27ma[27mo[27ms[27me[27mi[?2004l
+Master password: 
+Password to store: 
+Notes (optional): Da
+[+] Entry saved.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json add bank --username gideon[27m[71D[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27ma[27md[27md[27m [27mb[27ma[27mn[27mk[27m [27m-[27m-[27mu[27ms[27me[27mr[27mn[27ma[27mm[27me[27m [27mg[27mi[27md[27me[27mo[27mn      bENE    Benedictosefaosei[?2004l
+Master password: 
+Password to store: 
+Notes (optional): B
+[+] Entry saved.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json list[27m[49D[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[?2004l
+Master password: 
+bank
+email
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json get bank[27m[53D[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27mg[27me[27mt[27m [27mb[27ma[27mn[27mk[?2004l
+Master password: 
+Label: bank
+Username: Benedictosefaosei
+Password: Blacks
+Notes: B
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json remove email[27m[57D[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27mr[27me[27mm[27mo[27mv[27me[27m [27me[27mm[27ma[27mi[27ml[?2004l
+Master password: 
+[+] Entry removed.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json list[27m[49D[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[?2004l
+Master password: 
+bank
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h[7mpython password_manager.py --vault demo.json list[27m
+[K[A[63C[27mp[27my[27mt[27mh[27mo[27mn[27m [27mp[27ma[27ms[27ms[27mw[27mo[27mr[27md[27m_[27mm[27ma[27mn[27ma[27mg[27me[27mr[27m.[27mp[27my[27m [27m-[27m-[27mv[27ma[27mu[27ml[27mt[27m [27md[27me[27mm[27mo[27m.[27mj[27ms[27mo[27mn[27m [27ml[27mi[27ms[27mt[1B[K[A[112C[?2004l[1B
+Master password: 
+bank
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004hpython password_manager.py --vault demo.json list
+[K[K[?2004l
+Master password: 
+Error: Incorrect master password or vault has been tampered with.
+[1m[7m%[27m[1m[0m                                                                                                                                                                [0m[27m[24m[J(base) benedictoseisefa@Benedicts-MacBook-Pro Second Project % [K[?2004h
